@@ -1,0 +1,9 @@
+opencv-python
+mediapipe==0.10.9
+pyautogui
+numpy
+comtypes==1.1.13
+pycaw==20230407
+screen-brightness-control
+scikit-learn
+Pillow
